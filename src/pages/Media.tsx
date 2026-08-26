@@ -106,11 +106,11 @@ export default function Media() {
   if (error) return <p className="state-message state-message--error">{error}</p>
 
   if (isImage(location.pathname)) {
-    return <Image path={location.pathname.slice("/media/".length)} />
+    return <Image path={decodeURIComponent(location.pathname.slice("/media/".length))} />
   }
 
   if (isVideo(location.pathname)) {
-    return <Video path={location.pathname.slice("/media/".length)} />
+    return <Video path={decodeURIComponent(location.pathname.slice("/media/".length))} />
   }
 
   if (!dirs.length && !files.length) return <p className="state-message" >There is nothing in this directory.</p>
