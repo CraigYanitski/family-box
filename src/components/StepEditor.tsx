@@ -2,7 +2,7 @@ import type { Step, StepType } from '../utils/stepParsing'
 
 type SectionType = 'ingredient' | 'instruction'
 
-type SectionItem = Record<SectionType, string>
+type SectionItem = Record<StepType, string>
 
 //interface SectionDict {
 //  item: string
