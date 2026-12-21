@@ -144,6 +144,7 @@ export default function RecipeForm({ mode }: Props) {
       </div>
 
       <StepEditor
+        label={"ingredient"}
         lines={ingredients}
         onChange={updateIngredients}
         onAdd={addIngredient}
@@ -151,6 +152,7 @@ export default function RecipeForm({ mode }: Props) {
       />
 
       <StepEditor
+        label={"instruction"}
         lines={instructions}
         onChange={updateInstructions}
         onAdd={addInstruction}
